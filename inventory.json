@@ -1,7 +1,7 @@
 {
   "dealership": "Harbourview Volkswagen",
-  "generated_at": "2026-11-18T13:21:53",
-  "vehicle_count": 211,
+  "generated_at": "2026-12-09T22:15:47",
+  "vehicle_count": 214,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -11,14 +11,6 @@
       "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/57b06ca87e49.html",
       "condition": "used",
       "price": 17477.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Volkswagen Golf 2015 for salein Nanaimo",
-      "vin": "3VWCA7AU1FM504290",
-      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/c354e6a320f6.html",
-      "condition": "used",
-      "price": 19577.0,
       "price_currency": "CAD"
     },
     {
@@ -35,14 +27,6 @@
       "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/1ab842c269d4.html",
       "condition": "used",
       "price": 17977.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda CX-5 2018 for salein Nanaimo",
-      "vin": "JM3KFBDM0J0361222",
-      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/c217f2079b76.html",
-      "condition": "used",
-      "price": 21977.0,
       "price_currency": "CAD"
     },
     {
@@ -70,35 +54,35 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Kia Niro 2020 for salein Nanaimo",
-      "vin": "KNDCD3LD0L5433729",
-      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/e81948ba8ec4.html",
+      "name": "Honda Civic 2019 for salein Nanaimo",
+      "vin": "2HGFC2F57KH027132",
+      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/2b5fedbb166d.html",
       "condition": "used",
-      "price": 20377.0,
+      "price": 18999.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Mazda CX-30 2020 for salein Nanaimo",
-      "vin": "3MVDMBB7XLM136891",
-      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/0f2ab48ed5eb.html",
+      "name": "Toyota 4Runner 2019 for salein Nanaimo",
+      "vin": "JTEBU5JR4K5613523",
+      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/5b679ebdaeff.html",
       "condition": "used",
-      "price": 22377.0,
+      "price": 42977.0,
       "price_currency": "CAD"
     },
     {
-      "name": "RAM 1500 Classic 2020 for salein Nanaimo",
-      "vin": "3C6RR7KT9LG167610",
-      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/f8f219ff5c11.html",
+      "name": "Jeep Grand Cherokee 2020 for salein Nanaimo",
+      "vin": "1C4RJFBG9LC341451",
+      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/37863d677ff5.html",
       "condition": "used",
-      "price": 27977.0,
+      "price": 31977.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Volkswagen Jetta 2020 for salein Nanaimo",
-      "vin": "3VWCB7BU5LM037818",
-      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/7e38853a6697.html",
+      "name": "Lincoln Nautilus 2020 for salein Nanaimo",
+      "vin": "2LMPJ8K97LBL35605",
+      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/c4d8fb2d0f63.html",
       "condition": "used",
-      "price": 17977.0,
+      "price": 28500.0,
       "price_currency": "CAD"
     },
     {
@@ -106,15 +90,7 @@
       "vin": "3VV2B7AX1LM103678",
       "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/263462e543a0.html",
       "condition": "used",
-      "price": 23977.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Ford Explorer 2021 for salein Nanaimo",
-      "vin": "1FM5K8GC9MGA47311",
-      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/3c1447574642.html",
-      "condition": "used",
-      "price": 36999.0,
+      "price": 20977.0,
       "price_currency": "CAD"
     },
     {
@@ -130,7 +106,7 @@
       "vin": "3VV2B7AX1MM070862",
       "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/ada491d1002b.html",
       "condition": "used",
-      "price": 23977.0,
+      "price": 21977.0,
       "price_currency": "CAD"
     },
     {
@@ -139,14 +115,6 @@
       "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/26801a1ac78c.html",
       "condition": "used",
       "price": 41977.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Audi Q3 2022 for salein Nanaimo",
-      "vin": "WA1AECF32N1146730",
-      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/749ff0042f7c.html",
-      "condition": "used",
-      "price": 26377.0,
       "price_currency": "CAD"
     },
     {
@@ -162,7 +130,7 @@
       "vin": "WA1MXBF76ND013696",
       "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/097730a76c80.html",
       "condition": "used",
-      "price": 41977.0,
+      "price": 39977.0,
       "price_currency": "CAD"
     },
     {
@@ -170,23 +138,15 @@
       "vin": "3MW5R7J00N8C60542",
       "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/66f6df7d00dd.html",
       "condition": "used",
-      "price": 29977.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Volkswagen Golf R 2022 for salein Nanaimo",
-      "vin": "WVWEB7CD7NW175289",
-      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/45455926aaff.html",
-      "condition": "used",
-      "price": 35577.0,
+      "price": 27977.0,
       "price_currency": "CAD"
     },
     {
       "name": "Volkswagen Taos 2022 for salein Nanaimo",
-      "vin": "3VVLX7B22NM037170",
+      "vin": "3VVLX7B23NM097832",
       "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/2ba45dc54799.html",
       "condition": "used",
-      "price": 21277.0,
+      "price": 20977.0,
       "price_currency": "CAD"
     },
     {
@@ -198,6 +158,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Audi Q3 2023 for salein Nanaimo",
+      "vin": "WA1EECF32P1027077",
+      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/15fb135c19b3.html",
+      "condition": "used",
+      "price": 33977.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Audi Q5 2023 for salein Nanaimo",
       "vin": "WA1EAAFY6P2132131",
       "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/097682b2dccb.html",
@@ -206,11 +174,35 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Audi Q7 2023 for salein Nanaimo",
+      "vin": "WA1MXBF72PD000964",
+      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/c3acdf016bd4.html",
+      "condition": "used",
+      "price": 42500.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Honda Odyssey 2023 for salein Nanaimo",
       "vin": "5FNRL6H81PB500711",
       "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/6264fe930786.html",
       "condition": "used",
       "price": 40577.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Toyota Corolla 2023 for salein Nanaimo",
+      "vin": "5YFB4MDE6PP030744",
+      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/236374778482.html",
+      "condition": "used",
+      "price": 24500.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Toyota Tundra 2023 for salein Nanaimo",
+      "vin": "5TFLA5DB0PX101317",
+      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/4ef4c5a6b5e0.html",
+      "condition": "used",
+      "price": 47999.0,
       "price_currency": "CAD"
     },
     {
@@ -238,6 +230,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Chevrolet Trax 2024 for salein Nanaimo",
+      "vin": "KL77LFE25RC190020",
+      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/72cf0ff9a9df.html",
+      "condition": "used",
+      "price": 21977.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Mazda CX-50 2024 for salein Nanaimo",
       "vin": "7MMVABDYXRN176004",
       "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/b48aff9f8ff3.html",
@@ -251,6 +251,22 @@
       "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/6f1a37af341d.html",
       "condition": "used",
       "price": 38377.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen Atlas Cross Sport 2024 for salein Nanaimo",
+      "vin": "1V2FE2CA2RC223307",
+      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/4da904f5a534.html",
+      "condition": "used",
+      "price": 44500.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen Jetta 2024 for salein Nanaimo",
+      "vin": "3VWCM7BU5RM090473",
+      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/cc6bcfa47043.html",
+      "condition": "used",
+      "price": 20977.0,
       "price_currency": "CAD"
     },
     {
@@ -302,6 +318,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Subaru Crosstrek 2025 for salein Nanaimo",
+      "vin": "JF2GUHFC8S8242432",
+      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/d5405dcd6071.html",
+      "condition": "used",
+      "price": 32500.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Volkswagen Atlas Cross Sport 2025 for salein Nanaimo",
       "vin": "1V2HE2CA5SC225728",
       "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/bce0de98413f.html",
@@ -342,11 +366,19 @@
       "price_currency": "CAD"
     },
     {
-      "name": "RAM ProMaster Cargo Van 2026 for salein Nanaimo",
-      "vin": "3C6LRVCG4TE165934",
-      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/7048e23ecdf5.html",
+      "name": "Volkswagen Jetta GLI 2026 for salein Nanaimo",
+      "vin": "3VW2M7BU9TM067779",
+      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/7618890ff83d.html",
       "condition": "used",
-      "price": 49577.0,
+      "price": 37500.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen Taos 2026 for salein Nanaimo",
+      "vin": "3VV8C7B23TM060732",
+      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/a20aae592347.html",
+      "condition": "used",
+      "price": 30500.0,
       "price_currency": "CAD"
     },
     {
@@ -355,14 +387,6 @@
       "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/4b0bdc439f18.html",
       "condition": "used",
       "price": 37377.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Used Volkswagen Beetle for salein Nanaimo",
-      "vin": "3VWJ17AT0HM603037",
-      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/1ce9ab85b214.html",
-      "condition": "used",
-      "price": 16677.0,
       "price_currency": "CAD"
     },
     {
@@ -489,17 +513,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2015 Volkswagen Golf S/w Highl 2.0tdiin Nanaimo",
-      "vin": "3VWCA7AU1FM504290",
-      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/73178c7f3543.html",
-      "year": 2015,
-      "make": "Volkswagen",
-      "model": "Golf",
-      "condition": "used",
-      "price": 19577.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2017 Chevrolet Colorado 2wd Wtin Nanaimo",
       "vin": "1GCHSBEN7H1322993",
       "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/fb3231ddf4e6.html",
@@ -508,17 +521,6 @@
       "model": "Colorado",
       "condition": "used",
       "price": 19999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Volkswagen Beetle Trendlinein Nanaimo",
-      "vin": "3VWJ17AT0HM603037",
-      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/37c5332f3919.html",
-      "year": 2017,
-      "make": "Volkswagen",
-      "model": "Beetle",
-      "condition": "used",
-      "price": 16677.0,
       "price_currency": "CAD"
     },
     {
@@ -533,17 +535,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Mazda CX-5 GTin Nanaimo",
-      "vin": "JM3KFBDM0J0361222",
-      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/51674da07d7e.html",
-      "year": 2018,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "used",
-      "price": 21977.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2018 Volkswagen Atlas Comfort 3.6l V6in Nanaimo",
       "vin": "1V2LR2CA0JC515923",
       "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/c7e6bfbaf5ed.html",
@@ -552,17 +543,6 @@
       "model": "Atlas",
       "condition": "used",
       "price": 24977.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2018 Volkswagen Golf Comfort 5dr 1.8lin Nanaimo",
-      "vin": "3VWG17AU6JM289340",
-      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/55b039ca7680.html",
-      "year": 2018,
-      "make": "Volkswagen",
-      "model": "Golf",
-      "condition": "used",
-      "price": 20277.0,
       "price_currency": "CAD"
     },
     {
@@ -577,6 +557,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2019 Honda Civic LX CVT | NO Accidents, Cloth Seats, Backup Camerain Nanaimo",
+      "vin": "2HGFC2F57KH027132",
+      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/90542dd56a51.html",
+      "year": 2019,
+      "make": "Honda",
+      "model": "Civic",
+      "condition": "used",
+      "price": 18999.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2019 Mercedes-Benz A-Class A 220in Nanaimo",
       "vin": "WDD3G4FB0KW028959",
       "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/34fa25e9736d.html",
@@ -588,58 +579,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Mercedes-Benz GLA 250in Nanaimo",
-      "vin": "WDCTG4GB1KJ575870",
-      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/c98cddf7cb54.html",
-      "year": 2019,
-      "make": "Mercedes-Benz",
-      "model": "GLA",
-      "condition": "used",
-      "price": 18477.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Kia Niro Plug-In Hybrid EX Premium FWDin Nanaimo",
-      "vin": "KNDCD3LD0L5433729",
-      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/2079121f6910.html",
+      "name": "2020 Lincoln Nautilus Reserve AWD | NO Accidents, One-Owner, Sunroof, Backup Camerain Nanaimo",
+      "vin": "2LMPJ8K97LBL35605",
+      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/e896602d69a4.html",
       "year": 2020,
-      "make": "Kia",
-      "model": "Niro Plug-In Hybrid",
+      "make": "Lincoln",
+      "model": "Nautilus",
       "condition": "used",
-      "price": 20377.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Mazda CX-30 GXin Nanaimo",
-      "vin": "3MVDMBB7XLM136891",
-      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/e4a7a8e9b440.html",
-      "year": 2020,
-      "make": "Mazda",
-      "model": "CX-30",
-      "condition": "used",
-      "price": 22377.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 RAM 1500 Classic Expressin Nanaimo",
-      "vin": "3C6RR7KT9LG167610",
-      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/2600c4f03293.html",
-      "year": 2020,
-      "make": "RAM",
-      "model": "1500 Classic",
-      "condition": "used",
-      "price": 27977.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Volkswagen Jetta Comfort 1.4t 147hpin Nanaimo",
-      "vin": "3VWCB7BU5LM037818",
-      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/1395723d7a82.html",
-      "year": 2020,
-      "make": "Volkswagen",
-      "model": "Jetta",
-      "condition": "used",
-      "price": 17977.0,
+      "price": 28500.0,
       "price_currency": "CAD"
     },
     {
@@ -650,7 +597,7 @@
       "make": "Volkswagen",
       "model": "Tiguan",
       "condition": "used",
-      "price": 23977.0,
+      "price": 20977.0,
       "price_currency": "CAD"
     },
     {
@@ -661,7 +608,18 @@
       "make": "Volkswagen",
       "model": "Tiguan",
       "condition": "used",
-      "price": 26977.0,
+      "price": 23977.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020 Volkswagen Tiguan IQ Drive | NO Accidents, 1-Owner, Sunroof, Backup Camerain Nanaimo",
+      "vin": "3VV2B7AX1LM153500",
+      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/de1a32e98f1d.html",
+      "year": 2020,
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "condition": "used",
+      "price": 24500.0,
       "price_currency": "CAD"
     },
     {
@@ -683,18 +641,7 @@
       "make": "Volkswagen",
       "model": "Tiguan",
       "condition": "used",
-      "price": 23977.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Audi Q3 Komfortin Nanaimo",
-      "vin": "WA1AECF32N1146730",
-      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/e310cf521e54.html",
-      "year": 2022,
-      "make": "Audi",
-      "model": "Q3",
-      "condition": "used",
-      "price": 26377.0,
+      "price": 21977.0,
       "price_currency": "CAD"
     },
     {
@@ -749,7 +696,7 @@
       "make": "BMW",
       "model": "3 Series",
       "condition": "used",
-      "price": 29977.0,
+      "price": 27977.0,
       "price_currency": "CAD"
     },
     {
@@ -782,7 +729,7 @@
       "make": "Volkswagen",
       "model": "Taos",
       "condition": "used",
-      "price": 28977.0,
+      "price": 26977.0,
       "price_currency": "CAD"
     },
     {
@@ -793,18 +740,7 @@
       "make": "Volkswagen",
       "model": "Taos",
       "condition": "used",
-      "price": 29377.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Volkswagen Taos Comfortline 1.5 Tsiin Nanaimo",
-      "vin": "3VVLX7B26NM094438",
-      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/9e78f4dcb8d0.html",
-      "year": 2022,
-      "make": "Volkswagen",
-      "model": "Taos",
-      "condition": "used",
-      "price": 25377.0,
+      "price": 27977.0,
       "price_currency": "CAD"
     },
     {
@@ -826,7 +762,7 @@
       "make": "Volkswagen",
       "model": "Tiguan",
       "condition": "used",
-      "price": 27977.0,
+      "price": 25977.0,
       "price_currency": "CAD"
     },
     {
@@ -848,7 +784,7 @@
       "make": "Audi",
       "model": "Q5",
       "condition": "used",
-      "price": 29977.0,
+      "price": 28977.0,
       "price_currency": "CAD"
     },
     {
@@ -874,6 +810,50 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2023 Toyota Corolla LE CVT | NO Accidents, Cloth Seatsin Nanaimo",
+      "vin": "5YFB4MDE6PP030744",
+      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/c8777431f7ea.html",
+      "year": 2023,
+      "make": "Toyota",
+      "model": "Corolla",
+      "condition": "used",
+      "price": 24500.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Toyota Corolla LE CVT | NO Accidents, Cloth Seatsin Nanaimo",
+      "vin": "5YFB4MDE1PP049704",
+      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/0a0a331d634e.html",
+      "year": 2023,
+      "make": "Toyota",
+      "model": "Corolla",
+      "condition": "used",
+      "price": 24500.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Volkswagen Tiguan 2.0tsi Comfortline 8in Nanaimo",
+      "vin": "3VVMB7AX5PM091842",
+      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/57bda01bab3c.html",
+      "year": 2023,
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "condition": "used",
+      "price": 28500.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Volkswagen Tiguan Comfortline | NO Accidents, 1-Owner, Leatherette Seats, Backup Camerain Nanaimo",
+      "vin": "3VV2B7AX8PM033649",
+      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/8067266ae482.html",
+      "year": 2023,
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "condition": "used",
+      "price": 26999.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2023 Volkswagen Atlas ",
       "vin": "1V2BR2CAXPC538632",
       "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/new/dc368da5619a.html",
@@ -882,6 +862,39 @@
       "model": "Atlas",
       "condition": "new",
       "price": 37277.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Chevrolet Trax LSin Nanaimo",
+      "vin": "KL77LFE25RC190020",
+      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/ad280e92a6f6.html",
+      "year": 2024,
+      "make": "Chevrolet",
+      "model": "Trax",
+      "condition": "used",
+      "price": 21977.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Volkswagen Jetta Trendlinein Nanaimo",
+      "vin": "3VWCM7BUXRM095281",
+      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/aed3395a0885.html",
+      "year": 2024,
+      "make": "Volkswagen",
+      "model": "Jetta",
+      "condition": "used",
+      "price": 22500.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Volkswagen Jetta Trendlinein Nanaimo",
+      "vin": "3VWCM7BU5RM090473",
+      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/25d8e00bee4b.html",
+      "year": 2024,
+      "make": "Volkswagen",
+      "model": "Jetta",
+      "condition": "used",
+      "price": 20977.0,
       "price_currency": "CAD"
     },
     {
@@ -896,25 +909,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Volkswagen Taos Trendline FWDin Nanaimo",
-      "vin": "3VVCX7B23RM005107",
-      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/d4c4c2957b9a.html",
+      "name": "2024 Volkswagen Taos Comfortline | NO Accidents, Leatherette Seats, AWDin Nanaimo",
+      "vin": "3VVUX7B25RM089208",
+      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/7dc47b4afd88.html",
       "year": 2024,
       "make": "Volkswagen",
       "model": "Taos",
       "condition": "used",
-      "price": 22377.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Volkswagen Taos Highlinein Nanaimo",
-      "vin": "3VV4X7B21RM042533",
-      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/824e9a398b7e.html",
-      "year": 2024,
-      "make": "Volkswagen",
-      "model": "Taos",
-      "condition": "used",
-      "price": 32377.0,
+      "price": 24999.0,
       "price_currency": "CAD"
     },
     {
@@ -958,7 +960,7 @@
       "make": "Volkswagen",
       "model": "Taos",
       "condition": "used",
-      "price": 30477.0,
+      "price": 28977.0,
       "price_currency": "CAD"
     },
     {
@@ -969,7 +971,29 @@
       "make": "Volkswagen",
       "model": "Taos",
       "condition": "used",
-      "price": 30477.0,
+      "price": 28977.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Volkswagen Taos Comfortlinein Nanaimo",
+      "vin": "3VVUC7B24SM032922",
+      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/574d79ced556.html",
+      "year": 2025,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "used",
+      "price": 28500.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Volkswagen Taos Comfortlinein Nanaimo",
+      "vin": "3VVUC7B29SM049795",
+      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/351a2f808273.html",
+      "year": 2025,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "used",
+      "price": 28500.0,
       "price_currency": "CAD"
     },
     {
