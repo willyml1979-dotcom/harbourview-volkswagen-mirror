@@ -1,7 +1,7 @@
 {
   "dealership": "Harbourview Volkswagen",
-  "generated_at": "2026-12-09T22:26:33",
-  "vehicle_count": 225,
+  "generated_at": "2026-12-10T22:48:20",
+  "vehicle_count": 224,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -10,7 +10,7 @@
       "vin": "WVWGV7AJ2DW124581",
       "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/57b06ca87e49.html",
       "condition": "used",
-      "price": 17477.0,
+      "price": 15977.0,
       "price_currency": "CAD"
     },
     {
@@ -30,19 +30,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Volkswagen Atlas 2018 for salein Nanaimo",
-      "vin": "1V2LR2CA0JC515923",
-      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/0fa30ee5fffc.html",
-      "condition": "used",
-      "price": 24977.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Volkswagen Golf 2018 for salein Nanaimo",
       "vin": "3VWG17AU7JM277519",
       "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/1a315f2682bc.html",
       "condition": "used",
-      "price": 16677.0,
+      "price": 14977.0,
       "price_currency": "CAD"
     },
     {
@@ -154,7 +146,7 @@
       "vin": "3VV2B7AX8NM035267",
       "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/d87ae3c74ae6.html",
       "condition": "used",
-      "price": 27977.0,
+      "price": 25977.0,
       "price_currency": "CAD"
     },
     {
@@ -170,7 +162,7 @@
       "vin": "WA1EAAFY6P2132131",
       "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/097682b2dccb.html",
       "condition": "used",
-      "price": 29977.0,
+      "price": 28977.0,
       "price_currency": "CAD"
     },
     {
@@ -210,15 +202,15 @@
       "vin": "1V2BR2CAXPC538632",
       "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/dc368da5619a.html",
       "condition": "used",
-      "price": 35977.0,
+      "price": 33977.0,
       "price_currency": "CAD"
     },
     {
       "name": "Volkswagen Tiguan 2023 for salein Nanaimo",
-      "vin": "3VV8B7AX5PM006466",
+      "vin": "3VV2B7AX8PM033649",
       "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/42f413f98fac.html",
       "condition": "used",
-      "price": 32477.0,
+      "price": 26999.0,
       "price_currency": "CAD"
     },
     {
@@ -226,7 +218,7 @@
       "vin": "WA1ABAFY7R2125851",
       "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/09c2b9632b7a.html",
       "condition": "used",
-      "price": 34577.0,
+      "price": 31977.0,
       "price_currency": "CAD"
     },
     {
@@ -242,15 +234,15 @@
       "vin": "7MMVABDYXRN176004",
       "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/b48aff9f8ff3.html",
       "condition": "used",
-      "price": 38277.0,
+      "price": 36977.0,
       "price_currency": "CAD"
     },
     {
       "name": "Volkswagen Atlas 2024 for salein Nanaimo",
-      "vin": "1V2LR2CA2RC512209",
+      "vin": "1V2FR2CA0RC556996",
       "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/6f1a37af341d.html",
       "condition": "used",
-      "price": 38377.0,
+      "price": 39999.0,
       "price_currency": "CAD"
     },
     {
@@ -271,10 +263,10 @@
     },
     {
       "name": "Volkswagen Taos 2024 for salein Nanaimo",
-      "vin": "3VVCX7B23RM005107",
+      "vin": "3VVEX7B21RM036848",
       "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/22823752a0ce.html",
       "condition": "used",
-      "price": 21977.0,
+      "price": 24977.0,
       "price_currency": "CAD"
     },
     {
@@ -290,7 +282,7 @@
       "vin": "WA1AUCF34S1073679",
       "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/84184569232b.html",
       "condition": "used",
-      "price": 33977.0,
+      "price": 31977.0,
       "price_currency": "CAD"
     },
     {
@@ -306,7 +298,7 @@
       "vin": "JA4T5WA96SZ600951",
       "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/236746896fb1.html",
       "condition": "used",
-      "price": 45977.0,
+      "price": 43977.0,
       "price_currency": "CAD"
     },
     {
@@ -314,7 +306,7 @@
       "vin": "3N1CN8EV6SL863928",
       "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/11d05e021705.html",
       "condition": "used",
-      "price": 21977.0,
+      "price": 19977.0,
       "price_currency": "CAD"
     },
     {
@@ -330,7 +322,7 @@
       "vin": "1V2HE2CA5SC225728",
       "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/bce0de98413f.html",
       "condition": "used",
-      "price": 46977.0,
+      "price": 44977.0,
       "price_currency": "CAD"
     },
     {
@@ -338,7 +330,7 @@
       "vin": "WVG6YVEB1SH032739",
       "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/285ca5258294.html",
       "condition": "used",
-      "price": 69977.0,
+      "price": 68977.0,
       "price_currency": "CAD"
     },
     {
@@ -532,17 +524,6 @@
       "model": "Tiguan",
       "condition": "used",
       "price": 17977.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2018 Volkswagen Atlas Comfort 3.6l V6in Nanaimo",
-      "vin": "1V2LR2CA0JC515923",
-      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/c7e6bfbaf5ed.html",
-      "year": 2018,
-      "make": "Volkswagen",
-      "model": "Atlas",
-      "condition": "used",
-      "price": 24977.0,
       "price_currency": "CAD"
     },
     {
@@ -994,6 +975,17 @@
       "model": "Taos",
       "condition": "used",
       "price": 28500.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Volkswagen Taos Trendline AWD | NO Accidents, 1-Owner, Cloth Seats, Travel Assistin Nanaimo",
+      "vin": "3VV8C7B23TM060732",
+      "url": "https://willyml1979-dotcom.github.io/harbourview-volkswagen-mirror/used/7c4462bcd956.html",
+      "year": 2026,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "used",
+      "price": 30500.0,
       "price_currency": "CAD"
     },
     {
